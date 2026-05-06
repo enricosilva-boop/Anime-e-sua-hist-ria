@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página Web</title>
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+<body>
+<button id="botao-tema">Alternar Tema</button>
+
+    <nav>
+            <ul>
+                <a href="index.html">Voltar a pagina inicial</a>
+
+            </ul>
+        </nav>
+    <div class="container">
+
+        <div class="form_box">
+
+                <h2 class="title">Conte o que achou mais interessante sobre a história dos animes</h2>>
+
+                <form action="" method="get">
+
+                    <input type="text" name="name" placeholder="Seu nome">
+                    <input type="email" name="email" placeholder="Seu E-mail">
+                    
+                    
+                    <textarea name="message" placeholder="Escreva aqui"></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+
+        </div>
+
+    </div>
+
+<script>
+    const btn = document.getElementById("botao-tema");
+    btn.addEventListener("click", function() {
+         document.body.classList.toggle("dark-mode");
+    });
+</script>
+
+</body>
+
+
+
